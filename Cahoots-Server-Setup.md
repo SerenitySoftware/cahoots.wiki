@@ -59,5 +59,38 @@ $ sudo nohup cahootserver --port 80 >> /var/log/cahoots.log 2>&1 &
 
 #### Using the API or Web Interface
 
-* Browse to `http://your.domain.com:PORT/` to view the cahoots web interface
+* Send a POST to `http://your.cahoots.tld:[PORT]/api/` with the form-field `snippet` set to the value that you would like to analyze.
+```bash
+$ curl --data "snippet=5 x 5" http://your.cahoots.tld:[PORT]/api/
+{
+    "date": "2015-03-24T01:06:32.597534",
+    "query": "5 x 5",
+    "top": {
+        "subtype": "Simple",
+        "confidence": 100,
+        "type": "Equation",
+        "value": 25.0,
+        "data": {}
+    },
+    "results": {
+        "count": 1,
+        "matches": [
+            {
+                "subtype": "Simple",
+                "confidence": 100,
+                "type": "Equation",
+                "value": 25.0,
+                "data": {}
+            }
+        ],
+        "types": [
+            "Equation"
+        ]
+    },
+    "execution_seconds": 0.005945920944213867
+}
+```
+* Browse to `http://your.cahoots.tld:[PORT]/` to view the cahoots web interface
+
+Screenshot of the web interface:
 ![Cahoots Web Interface](http://i.imgur.com/EGJc91y.png)
