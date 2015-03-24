@@ -67,7 +67,7 @@ $ sudo nohup cahootserver --port 80 >> /var/log/cahoots.log 2>&1 &
 
 #### Using the API or Web Interface
 
-* Send a POST to `http://your.cahoots.tld:[PORT]/api/` with the form-field `snippet` set to the value that you would like to analyze.
+* Send a `POST` to `http://your.cahoots.tld:[PORT]/api/` with the form-field `snippet` set to the value that you would like to analyze.
 ```bash
 $ curl --data "snippet=5 x 5" http://your.cahoots.tld:[PORT]/api/
 {
