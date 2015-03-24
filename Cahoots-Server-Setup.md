@@ -1,5 +1,11 @@
-#### Installation and Setup
-* Run the command `sudo pip install cahoots` to install cahoots and its standalone web server.
+#### Installation
+
+* Run the command `sudo pip install cahoots` to install Cahoots and its standalone web server.
+* Part of the Cahoots setup script includes extracting and importing the location database. This may take a few moments and you will see the process detailed as Cahoots installs.
+
+
+#### Running the Server
+
 * Run the command `cahootserver --help` to view the usage details:
 ```bash
 $ cahootserver --help
