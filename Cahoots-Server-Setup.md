@@ -1,5 +1,56 @@
-1. Clone this repository and navigate into the clone's directory.
-2. Run the command `sudo ./setup/server_provision.sh` to install all dependencies and setup cahoots.
-3. Run the command `nohup ./web/server.py $` to start the web interface/api.
-4 To terminate the server: Run the command `killall server.py`
-5. Note: You can change the port the server runs on in /web/config.py. Some ports (ex: 80) require a privileged user.
+* Run the command `sudo pip install cahoots` to install cahoots and its standalone web server.
+* Run the command `cahootserver --help` to view the usage details.
+```
+Cahoots Server Help:
+
+	-h, --help
+		Show this help
+
+	-p [port], --port [port]
+		Set the port the server should listen on
+
+	-d, --debug
+		Run the server in debug mode (errors displayed, debug output)
+```
+* Note: Some ports require a privileged user.
+
+Example with default values:
+```
+$ cahootserver
+ * Running on http://0.0.0.0:8000/ (Press CTRL+C to quit)
+```
+
+Example with port 80 and debug mode:
+```
+$ sudo cahootserver --port 80 --debug
+ * 18:49:24 03/23/15 CDT * Bootstrapping AddressParser
+ * 18:49:24 03/23/15 CDT * Bootstrapping CoordinateParser
+ * 18:49:24 03/23/15 CDT * Bootstrapping EmailParser
+ * 18:49:24 03/23/15 CDT * Bootstrapping LandmarkParser
+ * 18:49:24 03/23/15 CDT * Bootstrapping MeasurementParser
+ * 18:49:24 03/23/15 CDT * Bootstrapping PostalCodeParser
+ * 18:49:24 03/23/15 CDT * Bootstrapping ProgrammingParser
+ * Running on http://0.0.0.0:80/ (Press CTRL+C to quit)
+ * Restarting with stat
+ * 18:49:28 03/23/15 CDT * Bootstrapping AddressParser
+ * 18:49:28 03/23/15 CDT * Bootstrapping CoordinateParser
+ * 18:49:28 03/23/15 CDT * Bootstrapping EmailParser
+ * 18:49:28 03/23/15 CDT * Bootstrapping LandmarkParser
+ * 18:49:28 03/23/15 CDT * Bootstrapping MeasurementParser
+ * 18:49:28 03/23/15 CDT * Bootstrapping PostalCodeParser
+ * 18:49:28 03/23/15 CDT * Bootstrapping ProgrammingParser
+```
+
+* Once the server is running, incoming requests will generate console output similar to this:
+```
+127.0.0.1 - - [23/Mar/2015 18:51:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [23/Mar/2015 18:51:10] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [23/Mar/2015 18:51:24] "POST /api/ HTTP/1.1" 200 -
+```
+
+* As a server admin you may wish to set up your own configuration for startup execution and logging out output. This web server is intentionally simple, and does not contain built-in options for automatic startup and logging. Eventually those options may be integrated.
+
+Example of a simple, no-fuss setup:
+```
+$ sudo nohup cahootserver --port 80 >> /var/log/cahoots.log 2>&1 &
+```
