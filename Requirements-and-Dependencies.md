@@ -1,6 +1,7 @@
 #### Software Requirements For Development
 ```
 python-dev
+python-pip
 sqlite3
 ```
 
