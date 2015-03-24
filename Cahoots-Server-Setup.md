@@ -48,7 +48,7 @@ $ sudo cahootserver --port 80 --debug
 127.0.0.1 - - [23/Mar/2015 18:51:24] "POST /api/ HTTP/1.1" 200 -
 ```
 
-* As a server admin you may wish to set up your own configuration for startup execution and logging out output. This web server is intentionally simple, and does not contain built-in options for automatic startup and logging. Eventually those options may be integrated.
+* As a server admin you may wish to set up your own configuration for startup execution and logging output. This web server is intentionally simple, and does not contain built-in options for automatic startup and logging. Eventually those options may be integrated.
 
 Example of a simple, no-fuss setup:
 ```
