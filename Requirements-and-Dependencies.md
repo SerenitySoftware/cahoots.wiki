@@ -5,7 +5,7 @@ python-pip
 sqlite3
 ```
 
-#### Python Package Requirements
+#### Python Module Requirements
 ```
 watchdog
 flask
