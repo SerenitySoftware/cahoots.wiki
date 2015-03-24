@@ -29,7 +29,7 @@ cahoots = CahootsParser()
 ***
 #### Config
 
-If the [BaseConfig](https://github.com/hickeroar/cahoots/blob/master/cahoots/config.py) does not contain the settings you want, you will need to create a config class that [extends the base config](https://github.com/hickeroar/cahoots/blob/master/web/config.py) and implements the options you want.
+If the [BaseConfig](https://github.com/SerenitySoftwareLLC/cahoots/blob/master/cahoots/config.py) does not contain the settings you want, you will need to create a config class that [extends the base config](https://github.com/SerenitySoftwareLLC/cahoots/blob/master/web/config.py) and implements the options you want.
 
 Using the BaseConfig:
 ```python
