@@ -2,6 +2,8 @@
 * Run the command `sudo pip install cahoots` to install cahoots and its standalone web server.
 * Run the command `cahootserver --help` to view the usage details:
 ```bash
+$ cahootserver --help
+
 Cahoots Server Help:
 
 	-h, --help
