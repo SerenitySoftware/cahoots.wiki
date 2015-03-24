@@ -1,3 +1,4 @@
+#### Installation and Setup
 * Run the command `sudo pip install cahoots` to install cahoots and its standalone web server.
 * Run the command `cahootserver --help` to view the usage details:
 ```
@@ -54,3 +55,9 @@ Example of a simple, no-fuss setup:
 ```
 $ sudo nohup cahootserver --port 80 >> /var/log/cahoots.log 2>&1 &
 ```
+
+
+#### Using the API or Web Interface
+
+* Browse to `http://your.domain.com:PORT/` to view the cahoots web interface
+![Cahoots Web Interface](http://i.imgur.com/EGJc91y.png)
