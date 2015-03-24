@@ -1,7 +1,7 @@
 #### Installation and Setup
 * Run the command `sudo pip install cahoots` to install cahoots and its standalone web server.
 * Run the command `cahootserver --help` to view the usage details:
-```
+```bash
 Cahoots Server Help:
 
 	-h, --help
@@ -16,13 +16,13 @@ Cahoots Server Help:
 * Note: Some ports require a privileged user.
 
 Example with default values:
-```
+```bash
 $ cahootserver
  * Running on http://0.0.0.0:8000/ (Press CTRL+C to quit)
 ```
 
 Example with port 80 and debug mode:
-```
+```bash
 $ sudo cahootserver --port 80 --debug
  * 18:49:24 03/23/15 CDT * Bootstrapping AddressParser
  * 18:49:24 03/23/15 CDT * Bootstrapping CoordinateParser
@@ -43,7 +43,7 @@ $ sudo cahootserver --port 80 --debug
 ```
 
 * Once the server is running, incoming requests will generate console output similar to this:
-```
+```bash
 127.0.0.1 - - [23/Mar/2015 18:51:07] "GET / HTTP/1.1" 200 -
 127.0.0.1 - - [23/Mar/2015 18:51:10] "POST / HTTP/1.1" 200 -
 127.0.0.1 - - [23/Mar/2015 18:51:24] "POST /api/ HTTP/1.1" 200 -
@@ -90,6 +90,7 @@ $ curl --data "snippet=5 x 5" http://your.cahoots.tld:[PORT]/api/
     "execution_seconds": 0.005945920944213867
 }
 ```
+
 * Browse to `http://your.cahoots.tld:[PORT]/` to view the cahoots web interface
 
 Screenshot of the web interface:
