@@ -7,16 +7,17 @@ sqlite3
 
 #### Python Package Requirements
 ```
+watchdog
 flask
 mako
 dateutils
 pyyaml
 pygments
 pyparsing
-simplebayes
 phonenumbers
 simplejson
 SereneRegistry
 LatLon
+simplebayes
 validate_email
 ```
