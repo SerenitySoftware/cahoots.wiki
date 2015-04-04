@@ -32,22 +32,25 @@ $ cahootserver
 Example with port 80 and debug mode:
 ```bash
 $ sudo cahootserver --port 80 --debug
- * 18:49:24 03/23/15 CDT * Bootstrapping AddressParser
- * 18:49:24 03/23/15 CDT * Bootstrapping CoordinateParser
- * 18:49:24 03/23/15 CDT * Bootstrapping EmailParser
- * 18:49:24 03/23/15 CDT * Bootstrapping LandmarkParser
- * 18:49:24 03/23/15 CDT * Bootstrapping MeasurementParser
- * 18:49:24 03/23/15 CDT * Bootstrapping PostalCodeParser
- * 18:49:24 03/23/15 CDT * Bootstrapping ProgrammingParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping AddressParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping CoordinateParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping DateParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping EmailParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping LandmarkParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping MeasurementParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping PostalCodeParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping ProgrammingParser
  * Running on http://0.0.0.0:80/ (Press CTRL+C to quit)
  * Restarting with stat
- * 18:49:28 03/23/15 CDT * Bootstrapping AddressParser
- * 18:49:28 03/23/15 CDT * Bootstrapping CoordinateParser
- * 18:49:28 03/23/15 CDT * Bootstrapping EmailParser
- * 18:49:28 03/23/15 CDT * Bootstrapping LandmarkParser
- * 18:49:28 03/23/15 CDT * Bootstrapping MeasurementParser
- * 18:49:28 03/23/15 CDT * Bootstrapping PostalCodeParser
- * 18:49:28 03/23/15 CDT * Bootstrapping ProgrammingParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping AddressParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping CoordinateParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping DateParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping EmailParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping LandmarkParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping MeasurementParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping PostalCodeParser
+ * 00:38:18 04/04/15 CDT * Bootstrapping ProgrammingParser
+
 ```
 
 * Once the server is running, incoming requests will generate console output similar to this:
